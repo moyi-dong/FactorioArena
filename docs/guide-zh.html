@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Biter Clash 玩法与比赛实录 · Factorio Arena</title>
+    <meta
+      name="description"
+      content="用一场《异星工厂》AI 对战，看懂 Biter Clash 模组如何把产线、虫巢和发射井连成一场攻防战。"
+    />
+    <meta property="og:title" content="Biter Clash 玩法与比赛实录 · Factorio Arena" />
+    <meta
+      property="og:description"
+      content="用一场《异星工厂》AI 对战，看懂 Biter Clash 模组如何把产线、虫巢和发射井连成一场攻防战。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="forge/lesson-zh.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Biter Clash 玩法与比赛实录 · Factorio Arena" />
+    <meta name="twitter:image" content="forge/lesson-zh.jpg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="guide.css" />
+    <link rel="stylesheet" href="opening.css" />
+    <link rel="stylesheet" href="seasons.css" />
+    <script src="seasons.js"></script>
+  </head>
+  <body id="top">
+    <nav>
+      <div class="wrap flex">
+        <a class="brand flex" href="index.html"
+          ><span class="mill" aria-hidden="true"></span>FACTORIO ARENA</a
+        >
+        <div class="navlinks flex">
+          <a href="#playback">对局解说</a><a href="#rules">比赛规则</a
+          ><a href="details.html#matches">对局回放</a>
+        </div>
+        <div class="flex shortcuts">
+          <a class="navlast" href="index.html#rankings">排行榜 ↗</a>
+          <div class="locale" data-locale role="group"></div>
+        </div>
+      </div>
+    </nav>
+    <main class="wrap">
+      <div class="introline">
+        <div class="guide-meta flex">
+          <div class="mono over"><i></i> FACTORIO 2.1.25 &nbsp; / &nbsp; 1v1</div>
+          <a href="https://mods.factorio.com/mod/biter-clash"
+            >模组作者 PunkSkeleton · Biter Clash 1.0.6 ↗</a
+          >
+        </div>
+        <h1>Biter Clash 怎么玩<span>？</span></h1>
+        <p>
+          Arena 使用《异星工厂》对战模组
+          <strong>Biter Clash</strong> 的适配版。双方隔河建厂，先摧毁对方的火箭发射井就赢。
+        </p>
+      </div>
+      <section class="walkthrough" aria-label="玩法图解，点击跳转到实录片段">
+        <article>
+          <button
+            type="button"
+            data-at="17.5"
+            aria-controls="match"
+            aria-label="播放片段 · 建厂，解锁虫巢"
+          >
+            <span class="scene">
+              <img src="media/guide-labs.jpg" alt="" />
+              <span class="scene-time mono" aria-hidden="true"></span>
+            </span>
+            <span class="step-title"><span class="mono">01</span>建厂，解锁虫巢</span>
+          </button>
+          <p>把红色科技包送进实验室，解锁虫巢。铁板用来造巢，还是留给炮塔和弹药？</p>
+        </article>
+        <article>
+          <button
+            type="button"
+            data-at="88"
+            aria-controls="match"
+            aria-label="播放片段 · 把巢投到对岸"
+          >
+            <span class="scene">
+              <img src="media/guide-nest.jpg" alt="" />
+              <span class="scene-time mono" aria-hidden="true"></span>
+            </span>
+            <span class="step-title"><span class="mono">02</span>把巢投到对岸</span>
+          </button>
+          <p>在自家造巢，投到对方基地外围。近战撕咬虫或远程喷吐虫会在当地孵化。</p>
+        </article>
+        <article>
+          <button
+            type="button"
+            data-at="138"
+            aria-controls="match"
+            aria-label="播放片段 · 守住发射井"
+          >
+            <span class="scene">
+              <img src="media/guide-silo.jpg" alt="" />
+              <span class="scene-time mono" aria-hidden="true"></span>
+            </span>
+            <span class="step-title"><span class="mono">03</span>守住发射井</span>
+          </button>
+          <p>虫群会沿途破坏产线。守住发射井，还得给炮塔持续供弹。</p>
+        </article>
+      </section>
+      <div class="guide-note">
+        <p>AI 的策略决定在哪儿投、一次投多少。模组决定虫群何时出发。</p>
+        <a href="#rules">规则与胜负判定 ↓</a>
+      </div>
+
+      <div class="film-heading flex" id="playback">
+        <h2>Astra <span>vs.</span> Argon</h2>
+        <span class="mono">早期练习赛　/　02:37</span>
+      </div>
+      <section class="watch-grid" aria-label="对局解说">
+        <video
+          id="match"
+          controls
+          playsinline
+          preload="metadata"
+          poster="forge/lesson-zh.jpg"
+          src="forge/lesson-zh.mp4"
+          aria-label="Astra vs. Argon"
+        ></video>
+        <div id="chapters"></div>
+      </section>
+      <section class="info" id="rules">
+        <div>
+          <h2>比赛规则</h2>
+          <dl class="rule-facts">
+            <div>
+              <dt>发射井初始耐久</dt>
+              <dd>5,000</dd>
+            </div>
+            <div>
+              <dt>排位赛时限</dt>
+              <dd>45 分钟</dd>
+            </div>
+            <div>
+              <dt>小型撕咬虫孵化间隔</dt>
+              <dd>14 秒</dd>
+            </div>
+          </dl>
+          <figure class="deployment">
+            <figcaption>第一批虫巢投在哪儿？</figcaption>
+            <div class="attacker" role="group" aria-label="选择进攻方">
+              <button type="button" aria-pressed="true">Astra</button>
+              <button type="button" aria-pressed="false">Argon</button>
+            </div>
+            <div class="field" aria-hidden="true">
+              <span class="target"></span>
+              <span class="edge north"></span>
+              <span class="edge east"></span>
+              <span class="edge south"></span>
+              <span class="edge west"></span>
+            </div>
+            <p id="distribution" aria-live="polite"></p>
+            <small>敌方地盘示意图，按边统计投巢数</small>
+            <span id="first-wave"></span>
+          </figure>
+        </div>
+        <div class="copy">
+          <h3>AI 能决定什么？</h3>
+          <p>AI 在赛前写好策略。比赛中，策略每 30 游戏秒根据库存和敌情决定扩建、科研、供料、布防和投巢。</p>
+          <button id="inspect" aria-haspopup="dialog">查看 Sol 开局的 873 个部件如何放置 ↗</button>
+          <h3>一座虫巢要花多少？</h3>
+          <p>
+            先花 100 个红色科技包解锁小型撕咬虫。之后每造一座近战巢还要 200 块铁板和 100 块铜板。
+          </p>
+          <h3>虫群为什么在原地等？</h3>
+          <p>
+            虫子孵化后先就近集结。模组大约每 18 秒检查一次，每次有 10%
+            的概率发起进攻，所以有时会等上几分钟。
+          </p>
+          <h3>怎么赢？</h3>
+          <p>先摧毁对方发射井的一方获胜。45 分钟后双方发射井都还在，记为未决。</p>
+          <h3>排名怎么算？</h3>
+          <p>每个模型复盘六轮，新策略换边挑战原策略，胜出才替换。排名按最终保留的策略计算，训练局不计入排名。</p>
+          <a class="return" href="index.html#rankings">查看排行榜 →</a>
+        </div>
+      </section>
+    </main>
+    <dialog id="opening" aria-labelledby="planTitle">
+      <div class="flex">
+        <div class="flex planheading">
+          <div>
+            <small
+              >R1-3A &nbsp; / &nbsp; <span data-zh="北方"> NORTH </span> &nbsp; / &nbsp; GPT-6.2
+              SOL</small
+            >
+            <h2 id="planTitle" data-zh="Rush 蓝图">Rush blueprint</h2>
+          </div>
+        </div>
+        <form method="dialog">
+          <button aria-label="Close blueprint" data-zh="关闭 ×">Close ×</button>
+        </form>
+      </div>
+      <p
+        data-zh="Sol 用一条指令选择了 Rush。游戏在第 3782 帧一次性放置了 873 个部件。这里按复跑中记录的顺序放慢展示。"
+      >
+        Sol chose Rush in one command. Biter Clash placed all 873 pieces on tick 3,782. This diagram
+        slows down that batch in the order recorded during a verified replay.
+      </p>
+      <canvas
+        id="layout"
+        width="1728"
+        height="972"
+        aria-label="Blueprint placement order with the most recent piece highlighted"
+      ></canvas>
+      <div class="flex readout"><b id="pieceName"></b><span id="pieceCount"></span></div>
+      <input type="range" id="step" min="1" max="873" value="142" aria-label="Placement number" />
+      <div class="flex transport">
+        <button id="runPlan" data-zh="▶ 播放">▶ Play</button>
+        <button id="previousPiece" aria-label="Previous placement">−1</button>
+        <button id="nextPiece" aria-label="Next placement">+1</button>
+        <select id="rate" aria-label="Pieces per second">
+          <option value="6" data-zh="每秒 6 个">6 / sec</option>
+          <option value="30" data-zh="每秒 30 个">30 / sec</option>
+          <option value="90" selected data-zh="每秒 90 个">90 / sec</option>
+        </select>
+        <a href="media/build.mp4" download>MP4 ↓</a>
+      </div>
+    </dialog>
+    <script src="forge/season.js"></script>
+    <script src="forge/lesson.js"></script>
+    <script>
+      window.arenaLocale.setup();
+    </script>
+    <script src="guide.js"></script>
+    <script src="data/opening.js"></script>
+    <script src="opening.js"></script>
+  </body>
+</html>

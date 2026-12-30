@@ -1,0 +1,131 @@
+@media (max-width: 420px) {
+  main.archive {
+    overflow-wrap: anywhere;
+  }
+  .archive-nav strong {
+    letter-spacing: 0.3px;
+  }
+  .archive-nav .title {
+    gap: 6px;
+  }
+  .archive-nav a {
+    font-size: 11px;
+  }
+}
+nav .locale {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+  border: 1px solid #88888566;
+  padding: 3px;
+  border-radius: 9px;
+  font:
+    650 13px/1.2 -apple-system,
+    BlinkMacSystemFont,
+    "PingFang SC",
+    sans-serif;
+  letter-spacing: 0;
+}
+nav .locale :is(a, span) {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-width: 44px;
+  padding: 0 9px;
+  height: 29px;
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+  letter-spacing: 0;
+  text-decoration: none;
+}
+nav .locale [aria-current] {
+  background: #202221;
+  color: white;
+}
+nav .locale a:hover,
+nav .locale a:focus-visible {
+  color: #a84300;
+  background: #ff85202b;
+}
+.archive-nav .locale [aria-current] {
+  background: #ffad57;
+  color: #161918;
+}
+.archive-nav .locale a:hover {
+  color: #ffbc71;
+}
+.archive-nav .title:nth-child(2),
+.shortcuts .navlast {
+  margin-left: auto;
+}
+@media (max-width: 1000px) {
+  nav .arena-links a:not(.guide-link) {
+    display: none;
+  }
+  nav .arena-links {
+    margin-left: auto;
+  }
+}
+@media (max-width: 780px) {
+  .archive-nav .title:nth-child(2) {
+    display: none;
+  }
+  nav .locale :is(a, span) {
+    min-width: 37px;
+    padding: 0 6px;
+    font-size: 12px;
+  }
+  nav .wrap:has(.arena-links) .data-link {
+    display: none;
+  }
+  nav .wrap:has(.arena-links) {
+    gap: 12px;
+  }
+  nav .shortcuts .navlast {
+    display: none;
+  }
+}
+@media (max-width: 540px) {
+  nav .wrap:has(.arena-links) .arena-links {
+    display: none;
+  }
+  .archive-nav strong {
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+  .archive-nav .title {
+    gap: 5px;
+  }
+}
+@media (max-width: 390px) {
+  nav .brand {
+    font-size: 16px;
+  }
+  .archive-nav strong {
+    font-size: 13px;
+  }
+}
+@media (max-width: 600px) {
+  main.archive .ranker {
+    grid-template-columns: 13px minmax(0, 1fr) 64px 51px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  main.archive .ranker > :nth-last-child(-n + 2) {
+    white-space: nowrap;
+    font-size: 11px;
+  }
+  main.archive .ranker strong {
+    font-size: 12px;
+  }
+  main.archive .metrics {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  main.archive .bar select {
+    max-width: 100%;
+  }
+}

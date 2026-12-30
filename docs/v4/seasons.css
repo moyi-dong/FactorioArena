@@ -1,0 +1,199 @@
+.seasons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5%;
+  margin: 0 auto;
+  width: min(1320px, 92%);
+}
+.seasons a {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  justify-content: center;
+  border-bottom: 2px solid #87877e45;
+  padding: 16px 2px 13px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: normal;
+  transition: background-color 0.15s;
+  color: inherit;
+}
+.seasons a:hover,
+.seasons a:focus-visible {
+  background: #ed742014;
+}
+.seasons a[aria-current="page"] {
+  border-color: #f76e23;
+  background: #ed742009;
+}
+.seasons b {
+  font:
+    700 13px/1.4 Menlo,
+    Consolas,
+    monospace;
+  white-space: nowrap;
+}
+.seasons a[aria-current="page"] b {
+  color: #b44200;
+}
+.seasons span {
+  opacity: 0.78;
+}
+.seasons.archive {
+  width: min(1180px, 94%);
+}
+.seasons.archive a[aria-current="page"] b {
+  color: #ffac52;
+}
+.seasons.cup {
+  width: min(1160px, 91%);
+}
+@media (max-width: 830px) {
+  .seasons a {
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 10px 0;
+    font-size: 11px;
+  }
+  .seasons b {
+    font-size: 12px;
+  }
+}
+@media (max-width: 420px) {
+  .seasons span {
+    font-size: 10px;
+  }
+  .seasons.archive ~ main {
+    overflow-wrap: anywhere;
+  }
+  header:has(+ .seasons.archive) nav strong {
+    letter-spacing: 0.3px;
+  }
+  header:has(+ .seasons.archive) nav .title {
+    gap: 6px;
+  }
+  header:has(+ .seasons.archive) nav a {
+    font-size: 11px;
+  }
+}
+nav .locale {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+  border: 1px solid #88888566;
+  padding: 3px;
+  border-radius: 9px;
+  font:
+    650 13px/1.2 -apple-system,
+    BlinkMacSystemFont,
+    "PingFang SC",
+    sans-serif;
+  letter-spacing: 0;
+}
+nav .locale :is(a, span) {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-width: 44px;
+  padding: 0 9px;
+  height: 29px;
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+  letter-spacing: 0;
+  text-decoration: none;
+}
+nav .locale [aria-current] {
+  background: #202221;
+  color: white;
+}
+nav .locale a:hover,
+nav .locale a:focus-visible {
+  color: #a84300;
+  background: #ff85202b;
+}
+.archive-nav .locale [aria-current] {
+  background: #ffad57;
+  color: #161918;
+}
+.archive-nav .locale a:hover {
+  color: #ffbc71;
+}
+.archive-nav .title:nth-child(2),
+.shortcuts .navlast {
+  margin-left: auto;
+}
+.seasons a {
+  text-decoration: none;
+}
+@media (max-width: 1000px) {
+  nav .arena-links a:not(.guide-link) {
+    display: none;
+  }
+  nav .arena-links {
+    margin-left: auto;
+  }
+}
+@media (max-width: 780px) {
+  .archive-nav .title:nth-child(2) {
+    display: none;
+  }
+  nav .locale :is(a, span) {
+    min-width: 37px;
+    padding: 0 6px;
+    font-size: 12px;
+  }
+  nav .wrap:has(.arena-links) .data-link {
+    display: none;
+  }
+  nav .wrap:has(.arena-links) {
+    gap: 12px;
+  }
+  nav .shortcuts .navlast {
+    display: none;
+  }
+}
+@media (max-width: 540px) {
+  nav .wrap:has(.arena-links) .arena-links {
+    display: none;
+  }
+  .archive-nav strong {
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+  .archive-nav .title {
+    gap: 5px;
+  }
+}
+@media (max-width: 390px) {
+  nav .brand {
+    font-size: 16px;
+  }
+  .archive-nav strong {
+    font-size: 13px;
+  }
+}
+@media (max-width: 600px) {
+  .seasons.archive ~ main .ranker {
+    grid-template-columns: 13px minmax(0, 1fr) 64px 51px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .seasons.archive ~ main .ranker > :nth-last-child(-n + 2) {
+    white-space: nowrap;
+    font-size: 11px;
+  }
+  .seasons.archive ~ main .ranker strong {
+    font-size: 12px;
+  }
+  .seasons.archive ~ main .metrics {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .seasons.archive ~ main .bar select {
+    max-width: 100%;
+  }
+}

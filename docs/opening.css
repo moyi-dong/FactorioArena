@@ -1,0 +1,100 @@
+#opening input[type="range"] {
+  width: 100%;
+  accent-color: var(--o);
+}
+#opening {
+  max-height: 93vh;
+  width: min(95vw, 980px);
+  overflow: auto;
+  padding: 22px 26px;
+  color: #f7f8fb;
+  background: #171b20;
+  border-radius: 14px;
+}
+#opening h2 {
+  font-size: 29px;
+  margin-top: 4px;
+}
+#opening small {
+  font-size: 12px;
+  color: #ffae72;
+}
+#opening p {
+  color: #c1c9cc;
+  line-height: 1.45;
+  font-size: 14px;
+  margin: 12px 0;
+}
+#layout {
+  display: block;
+  width: 100%;
+  max-height: 54vh;
+  object-fit: contain;
+  background: #0c1c26;
+  border-radius: 7px;
+}
+#opening .readout {
+  margin-top: 13px;
+  font-size: 15px;
+}
+#pieceCount {
+  font: 600 14px var(--mono);
+  color: #ffc48d;
+}
+#opening button,
+#opening select {
+  border-radius: 5px;
+  border: 1px solid #545961;
+  background: #20262b;
+  padding: 7px 13px;
+  font-size: 14px;
+  color: #fff;
+  white-space: nowrap;
+}
+#opening button:hover {
+  border-color: var(--o);
+}
+#opening button:disabled {
+  opacity: 0.4;
+}
+#opening .transport {
+  justify-content: start;
+  gap: 9px;
+}
+#opening #runPlan {
+  width: 90px;
+  background: #ff842c;
+  color: #211b16;
+  font-weight: 650;
+  border: none;
+}
+#opening .transport a {
+  margin-left: auto;
+  font-size: 14px;
+}
+@media (max-width: 740px) {
+  #opening {
+    padding: 16px 12px;
+  }
+  #opening button,
+  #opening select {
+    font-size: 12px;
+    padding: 7px 8px;
+  }
+  #opening .transport {
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  #opening .planheading {
+    gap: 8px;
+  }
+  #opening h2 {
+    font-size: 20px;
+  }
+  #opening small {
+    font-size: 10px;
+  }
+  #opening .readout {
+    font-size: 13px;
+  }
+}
